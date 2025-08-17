@@ -1,0 +1,11 @@
+.venv
+/build/
+*.egg-info
+*.pyc
+/.idea/
+/venv/
+/data/
+/outputs/
+/model/
+/gluefactory/settings.py
+__pycache__
